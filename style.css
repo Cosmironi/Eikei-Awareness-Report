@@ -1,0 +1,124 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap');
+
+:root {
+--primary-color: #ffc2d1;
+--secondary-color: #ff8fab;
+--tertiary-color: #c9184a;
+--primary-text-color:#9d174d;
+--secondary-text-color:white;
+--background-color:#eeb3c2;
+}
+
+.amatic-sc-regular {
+  font-family: "Amatic SC", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.amatic-sc-bold {
+  font-family: "Amatic SC", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+body {
+    font-family: "Amatic SC", sans-serif;
+    text-align: center;
+    margin: 0;
+    background-color: var(--background-color);
+}
+
+header {
+    background-color: var(--secondary-color);
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo {
+    width: 80px;
+    height: auto;
+}
+
+.icon {
+    width: 20px;
+    height: 20px;
+}
+
+h1 {
+    color: var(--secondary-text-color);
+    margin: 0;
+    padding: 20px;
+    font-size: 50px;
+    text-align: center;
+}
+
+.container {
+    width: 500px;
+    margin: auto;
+    padding: 30px;
+    background-color: #ffc2d1;
+    border-radius: 20px;
+}
+
+
+
+h2{
+    font-size: 50px;
+}
+
+h2, p{
+    font-family: "Amatic SC", sans-serif;
+
+}
+
+p {
+    color: #9d174d;
+    font-size: 25px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin: 15px;
+}
+
+input,
+textarea {
+    width: 80%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+
+textarea {
+    height: 120px;
+}
+
+button,
+a {
+    background-color: #ff8fab;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    cursor: pointer;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+button:hover,
+a:hover {
+    background-color: #c9184a;
+}
